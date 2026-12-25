@@ -1,4 +1,10 @@
+[![Fjell HTTP API · Python. Requests and responses.](https://raw.githubusercontent.com/fjellgrunn/.github/852d51c72c2be6148576036a765d66b113c54f45/art/python-http-api.jpg)](https://getfjell.com/http-api.html?language=python)
+
+[Field guide](https://getfjell.com/http-api.html?language=python) · [Diagram](https://getfjell.com/diagrams.html?language=python#flow-http-api) · [Connections](https://getfjell.com/architecture.html?language=python#part-http-api) · [Playbook](https://github.com/fjellgrunn/python-http-api/blob/0d920b3f0a9ebc4cf7beefa4ae684ddbc1a02167/docs/playbooks.md) · [For agents](https://getfjell.com/agents.html)
+
 # Fjell http-api for Python
+
+> Put the HTTP boundary behind a small interface. Check success and failure on the same path and preserve the original request identity.
 
 **Source preview · Python 3.11+ · Apache-2.0**
 
